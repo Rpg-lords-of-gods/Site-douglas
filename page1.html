@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para Isabelli - Página 1</title>
+    <link rel="stylesheet" href="../css/page1.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&family=Dancing+Script:wght@700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div class="background-hearts"></div>
+
+    <div class="container fade-in">
+        <div class="counter">Página 1 de 6</div>
+
+        <h1 class="title">
+            Para Isabelli <span class="heart">💖</span>
+        </h1>
+
+        <div class="message">
+            <p>Oi Isabelli! 💕 Sei que você está fazendo ADS e ama tecnologia, então preparei algo especial só pra você.
+            </p>
+            <p>Vamos começar com uma charadinha bem do nosso mundo de TI:</p>
+        </div>
+
+        <div class="code-box">
+            <p class="comment">// Charada do Código:</p>
+            <p class="code">if (você.sorri) {</p>
+            <p class="code">&nbsp;&nbsp;meu.dia.melhora();</p>
+            <p class="code">&nbsp;&nbsp;sistema.coracao.acelera();</p>
+            <p class="code">}</p>
+        </div>
+
+        <div class="question">
+            <p><strong>O que acontece quando você sorri, segundo o código?</strong></p>
+        </div>
+
+        <div class="buttons">
+            <button onclick="checkAnswer('certo')">💞 Meu dia melhora e o coração acelera</button>
+            <button onclick="checkAnswer('errado')"> O código dá erro</button>
+            <button onclick="checkAnswer('errado')"> Precisa de debug</button>
+        </div>
+
+        <p class="hint">💡 Dica: leia cada linha do código com o coração.</p>
+
+        <div id="result" class="result-box">
+            <p id="result-text"></p>
+            <button id="next-btn" onclick="goToNextPage()"> Ir para Página 2</button>
+        </div>
+    </div>
+
+    <footer>
+        <p>Feito com 💗 por alguém que sorri só de pensar em você</p>
+    </footer>
+
+    <script src="../js/page1.js"></script>
+</body>
+
+</html>

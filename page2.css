@@ -1,0 +1,193 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    color: white;
+    background: linear-gradient(135deg, #ff9a9e 0%, #fad0c4 100%);
+    min-height: 100vh;
+    overflow-x: hidden;
+    text-align: center;
+    position: relative;
+}
+
+.container {
+    max-width: 650px;
+    margin: 60px auto;
+    background: rgba(255, 255, 255, 0.15);
+    border-radius: 25px;
+    padding: 50px;
+    backdrop-filter: blur(15px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    animation: fade-in 1.5s ease forwards;
+}
+
+.counter {
+    background: rgba(255, 255, 255, 0.3);
+    padding: 8px 20px;
+    border-radius: 30px;
+    display: inline-block;
+    font-weight: 600;
+    color: #fff8e1;
+    margin-bottom: 15px;
+}
+
+.title {
+    font-family: 'Dancing Script', cursive;
+    font-size: 2.8em;
+    margin-bottom: 20px;
+    color: #fff;
+    text-shadow: 0 0 10px rgba(255, 255, 255, 0.8);
+}
+
+.heart {
+    animation: heartbeat 1.5s infinite;
+}
+
+@keyframes heartbeat {
+
+    0%,
+    100% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.3);
+    }
+}
+
+.message {
+    font-size: 1.1em;
+    line-height: 1.7;
+    text-align: left;
+    margin: 20px 0;
+}
+
+.code-box {
+    background: #2d3748;
+    padding: 20px;
+    border-radius: 12px;
+    font-family: 'Courier New', monospace;
+    text-align: left;
+    box-shadow: 0 0 15px rgba(255, 255, 255, 0.1);
+    margin: 25px 0;
+}
+
+.comment {
+    color: #90ee90;
+}
+
+.code {
+    color: #ffa500;
+}
+
+.question {
+    background: rgba(255, 255, 255, 0.2);
+    padding: 15px;
+    border-radius: 12px;
+    margin: 20px 0;
+    font-weight: 600;
+}
+
+button {
+    background: linear-gradient(135deg, #ffb199 0%, #ff0844 100%);
+    color: #fff;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 30px;
+    font-size: 1em;
+    cursor: pointer;
+    margin: 8px;
+    font-weight: 600;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 20px rgba(255, 105, 180, 0.6);
+}
+
+.hint {
+    color: #fff3b0;
+    font-style: italic;
+    font-size: 0.95em;
+    margin-top: 10px;
+}
+
+.result-box {
+    display: none;
+    margin-top: 25px;
+    padding: 20px;
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 12px;
+}
+
+.nav-buttons {
+    margin-top: 30px;
+}
+
+.btn-secondary {
+    background: rgba(255, 255, 255, 0.3);
+    color: white;
+    font-size: 0.9em;
+    padding: 8px 15px;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-secondary:hover {
+    background: rgba(255, 255, 255, 0.5);
+}
+
+footer {
+    margin-top: 40px;
+    font-size: 0.9em;
+    opacity: 0.8;
+}
+
+/* --- Animações --- */
+@keyframes fade-in {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* --- Corações Flutuantes --- */
+.background-hearts::before,
+.background-hearts::after {
+    content: "💕 💞 💖 💗 💓 💘";
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    font-size: 2rem;
+    animation: floatHearts 15s linear infinite;
+    opacity: 0.2;
+}
+
+@keyframes floatHearts {
+    0% {
+        transform: translateY(100vh);
+        opacity: 0;
+    }
+
+    20% {
+        opacity: 0.3;
+    }
+
+    100% {
+        transform: translateY(-100vh);
+        opacity: 0;
+    }
+}

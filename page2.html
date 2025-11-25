@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para Isabelli - Página 2</title>
+    <link rel="stylesheet" href="../css/page2.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&family=Dancing+Script:wght@700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div class="background-hearts"></div>
+
+    <div class="container fade-in">
+        <div class="counter">Página 2 de 6</div>
+
+        <h1 class="title">Charada Codificada <span class="heart">💕</span></h1>
+
+        <div class="message">
+            <p>Sei que você está aprendendo coisas incríveis na faculdade! 🎓</p>
+            <p>Então aqui vai uma charada com um toque de programação:</p>
+        </div>
+
+        <div class="code-box">
+            <p class="comment">// Onde os códigos ganham vida...</p>
+            <p class="code">local = "Biopark";</p>
+            <p class="code">aluna = "Isabelli";</p>
+            <p class="code">resultado = local + " + " + aluna;</p>
+            <p class="code">print(resultado); <span class="comment">// ??</span></p>
+        </div>
+
+        <div class="question">
+            <p><strong>O que esse código vai imprimir?</strong></p>
+        </div>
+
+        <div class="buttons">
+            <button onclick="checkAnswer('certo')">Biopark + Isabelli</button>
+            <button onclick="checkAnswer('errado')">Erro de sintaxe</button>
+            <button onclick="checkAnswer('errado')">Isabelli no Biopark</button>
+        </div>
+
+        <p class="hint">💡 Dica: é só uma simples concatenação de strings! 💭</p>
+
+        <div id="result" class="result-box">
+            <p id="result-text"></p>
+            <button id="next-btn" onclick="goToNextPage()">Ir para Página 3</button>
+        </div>
+
+        <div class="nav-buttons">
+            <button class="btn-secondary" onclick="window.location.href='page1.html'">Voltar</button>
+            <button class="btn-secondary" onclick="window.location.href='page3.html'">Pular</button>
+        </div>
+    </div>
+
+    <footer>
+        <p>Feito com 💗 e lógica por alguém que pensa em você</p>
+    </footer>
+
+    <script src="../js/page2.js"></script>
+</body>
+
+</html>
